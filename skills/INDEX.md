@@ -28,11 +28,11 @@ Large binaries, `.git` folders, `node_modules`, and files over 500 KB were left 
 
 | Skill folder | Purpose | Upstream |
 |---|---|---|
-| `brainstorming`, `diagnosing-superpowers`, `dispatching-parallel-agents`, `executing-plans`, `finishing-a-development-branch`, `receiving-code-review`, `requesting-code-review`, `subagent-driven-development`, `systematic-debugging`, `test-driven-development`, `using-git-worktrees`, `using-superpowers`, `verification-before-completion`, `writing-plans`, `writing-skills` | Brainstorm, plan, execute, and review | https://github.com/obra/superpowers |
+| `diagnosing-superpowers`, `dispatching-parallel-agents`, `executing-plans`, `finishing-a-development-branch`, `receiving-code-review`, `requesting-code-review`, `subagent-driven-development`, `systematic-debugging`, `test-driven-development`, `using-git-worktrees`, `verification-before-completion`, `writing-plans`, `writing-skills` | Brainstorm, plan, execute, and review | https://github.com/obra/superpowers |
 | `find-skills` | Find new skills | https://github.com/vercel-labs/skills |
 | `skill-creator` | Create new skills | https://github.com/anthropics/skills |
 | `claude-md-improver` | Improve `CLAUDE.md` files (from the official Claude plugins marketplace) | https://github.com/anthropics/claude-plugins-official |
-| `caveman`, `cavecrew`, `caveman-commit`, `caveman-compress`, `caveman-discover`, `caveman-evidence-review`, `caveman-explore`, `caveman-help`, `caveman-learn`, `caveman-manage`, `caveman-optimize`, `caveman-review`, `caveman-setup`, `caveman-stats`, `investigate-first`, `lean-build`, `megacave`, `migration`, `safe-refactor`, `surgical-patch`, `ultracave`, `verify-and-stop` | Terse "caveman" output and related helpers | https://github.com/JuliusBrussee/caveman |
+| `caveman`, `cavecrew`, `caveman-commit`, `caveman-discover`, `caveman-evidence-review`, `caveman-explore`, `caveman-help`, `caveman-learn`, `caveman-manage`, `caveman-optimize`, `caveman-review`, `caveman-setup`, `caveman-stats`, `investigate-first`, `lean-build`, `megacave`, `migration`, `safe-refactor`, `surgical-patch`, `ultracave`, `verify-and-stop` | Terse "caveman" output and related helpers | https://github.com/JuliusBrussee/caveman |
 | `hud` | Status HUD for Claude Code | https://github.com/jarrodwatts/claude-hud |
 
 ### GSAP
@@ -55,6 +55,10 @@ These were already installed in `~/.claude/skills` before this repo existed. Cop
 | `web-design-guidelines` | Review UI code against web interface guidelines | source not recorded |
 
 Not committed (over 500 KB): `impeccable/scripts/live-browser.js` and `impeccable/scripts/data/font-index.json`. They only exist on Cathy's Mac. Reinstall impeccable from upstream on another machine.
+
+### Removed on purpose (Dec 1, 2026)
+
+Cathy removed these because they fired too often or sent file text to an outside model provider. Do not reinstall them unless she asks: `using-superpowers`, `brainstorming` (both from obra/superpowers), and `caveman-compress` (from JuliusBrussee/caveman).
 
 ## Related public repos (not vendored here)
 
