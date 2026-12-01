@@ -4,6 +4,13 @@ Sources: reel #01 @aj.on.ai "30 reasons your site looks vibecoded" (transcript +
 
 Creator lists are opinions, not laws. Treat each as: do not use by default; use only on purpose, when Cathy chooses it.
 
+## How to read this list
+
+- One of these patterns can be fine. A pile of them is what reads as AI-made.
+- A project's own design system wins over this list. Use its overlapping motifs sparingly, and do not invent extras.
+- Before designing, ask for or look at a real reference. Before finishing, check the work against this list.
+- Also watch for: italic accent words in headlines, tight negative kerning on headings, long or repetitive copy, and many tints of one color.
+
 ## A. Visual / UI rules
 
 1. No harsh or purple-to-blue / violet-to-pink gradients; no gradient text; no gradient backgrounds.

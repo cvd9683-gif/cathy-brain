@@ -31,3 +31,9 @@ coverage/
 *.mp4
 *.mov
 *.webm
+
+# Claude-managed synced skills (machine-local)
+skills/synced/
+# Over the 500 KB limit; kept on disk so impeccable works locally, not committed
+skills/impeccable/scripts/live-browser.js
+skills/impeccable/scripts/data/font-index.json

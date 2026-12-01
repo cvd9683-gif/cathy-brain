@@ -41,6 +41,21 @@ Large binaries, `.git` folders, `node_modules`, and files over 500 KB were left 
 |---|---|---|
 | `gsap-core`, `gsap-frameworks`, `gsap-performance`, `gsap-plugins`, `gsap-react`, `gsap-scrolltrigger`, `gsap-timeline`, `gsap-utils` | GSAP animation skills (the repo Kia sent on Sep 22, 2026) | https://github.com/greensock/gsap-skills |
 
+### Moved in from Cathy's Mac (Dec 1, 2026)
+
+These were already installed in `~/.claude/skills` before this repo existed. Copied as-is; symlinked ones were resolved to real files.
+
+| Skill folder | Purpose | Upstream |
+|---|---|---|
+| `anti-ui-slop` | Ground UI in real screens (UIZZE), design contract, finish gate | see `skills/anti-ui-slop/MANIFEST.json` |
+| `canvas-design` | Posters and static visual art as PNG or PDF | https://github.com/anthropics/skills |
+| `theme-factory` | Preset color and font themes for artifacts | https://github.com/anthropics/skills |
+| `design-taste-frontend` | Anti-slop frontend taste for landing pages and portfolios | source not recorded |
+| `impeccable` | Frontend design, critique, and polish | https://github.com/pbakaus/impeccable |
+| `web-design-guidelines` | Review UI code against web interface guidelines | source not recorded |
+
+Not committed (over 500 KB): `impeccable/scripts/live-browser.js` and `impeccable/scripts/data/font-index.json`. They only exist on Cathy's Mac. Reinstall impeccable from upstream on another machine.
+
 ## Related public repos (not vendored here)
 
 Install these from GitHub when the work needs them.
