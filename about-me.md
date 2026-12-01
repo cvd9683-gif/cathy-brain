@@ -31,5 +31,8 @@ Figma, Notion, Google Workspace, GitHub, Discord, and Framer. I am moving off Fr
 
 - **Sophia Manalo and Beverly Yip's portfolios.** Take: the show-and-tell balance, scannable case studies, and product-native visuals.
 - **Kia Bai's case study structure.** Take: the short one-minute pitch flow (overview, problem, solutions right away, then a brief process).
+- **Queenie Hsiao's portfolio.** Take: how to pitch an idea and frame a case study clearly.
+
+Project-specific references live in `taste/` (starting with `taste/case-studies.md`) so each project only pulls the references that fit what Cathy is building.
 
 Do not invent facts about Cathy, her clients, or her projects. If something is not in this file, `projects/`, or a handoff, ask.
