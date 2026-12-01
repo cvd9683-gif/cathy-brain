@@ -20,3 +20,14 @@ Desktop.ini
 node_modules/
 __pycache__/
 *.pyc
+.venv
+.venv*
+venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+coverage/
+*.mp4
+*.mov
+*.webm

@@ -15,6 +15,7 @@ Repo: https://github.com/cvd9683-gif/cathy-brain (private)
 | `AI-SLOP-RULES.md` | Universal visual and writing anti-slop rules |
 | `skills/` | Curated public skill folders, flattened so Claude can load them |
 | `skills/INDEX.md` | Index of those skills plus related public repos |
+| `workflows/context-sharing.md` | How Claude, Codex, ChatGPT, and Grok Bot stay in sync |
 | `workflows/ohneis-3d-website-guide.md` | Ohneis Side A 3D website workflow |
 | `handoffs/` | End-of-session handoff notes, before `/clear` |
 | `projects/` | Per-project context files |

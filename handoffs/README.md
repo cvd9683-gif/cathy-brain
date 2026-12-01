@@ -10,9 +10,9 @@ Use a filename like `YYYY-MM-DD-project-name.md`.
 # Handoff: [project] - [date]
 
 1. Goal
-2. Current status
-3. Files changed
-4. What failed (and why; do not repeat this)
-5. Next step
-6. Open questions
+2. Status
+3. Files
+4. Changes
+5. What failed and why (do not repeat this)
+6. Next step
 ```

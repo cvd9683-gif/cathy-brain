@@ -6,7 +6,7 @@ https://github.com/cvd9683-gif/cathy-brain
 
 Paste this file into Claude Code or a Claude Desktop project if you need a walkthrough of the remaining Mac and tool setup. Do not create a second brain repo. Do not invent a second set of taste rules. Confirm each machine change with Cathy before you edit files in her home directory.
 
-Related files in this repo: `AGENTS.md`, `CLAUDE.md`, `about-me.md`, `style.md`, `AI-SLOP-RULES.md`, `skills/INDEX.md`, `workflows/ohneis-3d-website-guide.md`, `handoffs/README.md`, `projects/README.md`, `setup/claude-session-start-hook.json`.
+Related files in this repo: `AGENTS.md`, `CLAUDE.md`, `about-me.md`, `style.md`, `AI-SLOP-RULES.md`, `skills/INDEX.md`, `workflows/context-sharing.md`, `workflows/ohneis-3d-website-guide.md`, `handoffs/README.md`, `projects/README.md`, `setup/claude-session-start-hook.json`.
 
 ---
 
