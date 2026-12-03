@@ -56,6 +56,25 @@ These were already installed in `~/.claude/skills` before this repo existed. Cop
 
 Not committed (over 500 KB): `impeccable/scripts/live-browser.js` and `impeccable/scripts/data/font-index.json`. They only exist on Cathy's Mac. Reinstall impeccable from upstream on another machine.
 
+### From Nick Saraev's "25 Claude Code plugins" reel (Dec 3, 2026)
+
+Reel: https://www.instagram.com/reel/DgP6f32vdxA/ (creator @nick_saraev). He shows 5 of the 25 and gates the other 20 behind a "comment CLAUDE" DM, so those 20 are not here.
+
+| Skill folder | Purpose | Upstream |
+|---|---|---|
+| `ponytail`, `ponytail-audit`, `ponytail-debt`, `ponytail-gain`, `ponytail-help`, `ponytail-review` | Smallest complete change, fewer extra files and lines | https://github.com/DietrichGebert/ponytail |
+| `unslop` | Audit and redesign AI-looking UI (CC BY 4.0, keep the credit to Damir Sokolovsky). Left out one 556 KB reference image, `references/refs/beacon-engraving.webp` | https://github.com/heydamir/unslop |
+| `claude-automation-recommender` | Scan a project and recommend hooks, skills, subagents, and MCP servers (the "Claude Code Setup" plugin) | https://github.com/anthropics/claude-plugins-official/tree/main/plugins/claude-code-setup |
+
+Notes:
+- Ponytail only works reliably when its `SessionStart` hook injects the rules. A plain skill copy rarely activates on its own (JetBrains tested this). Type `/ponytail` to turn it on, or install the full plugin: `/plugin marketplace add DietrichGebert/ponytail` then `/plugin install ponytail@ponytail`. The reel claims over 50% savings; JetBrains measured about 10% lower cost.
+- `unslop` overlaps with `anti-ui-slop` and `taste-skill`. Its optional story video script needs Playwright and ffmpeg.
+
+Not vendored, install the full plugin or tool instead:
+
+- **Elephant-Goldfish Model (EGM), Google:** https://github.com/google/elephant-goldfish-model (Apache 2.0). Its skills read reviewer prompts and standards from the plugin folder, so copying only the skills breaks them. Claude Code: `claude plugin marketplace add google/elephant-goldfish-model`, then `claude plugin install egm@egm`.
+- **Agent Reach:** https://github.com/Panniantong/Agent-Reach. A CLI that needs installing, and LinkedIn, X, Instagram, and Reddit need a login. Its own docs say to use a secondary account. Skipped on purpose.
+
 ### Removed on purpose (Dec 1, 2026)
 
 Cathy removed these because they fired too often or sent file text to an outside model provider. Do not reinstall them unless she asks: `using-superpowers`, `brainstorming` (both from obra/superpowers), and `caveman-compress` (from JuliusBrussee/caveman).
@@ -66,7 +85,7 @@ Install these from GitHub when the work needs them.
 
 ### Unslop and design systems
 
-- https://github.com/heydamir/unslop
+- https://github.com/heydamir/unslop (vendored as `unslop`)
 - https://github.com/erkamyaman/unslop-anything
 - https://github.com/theclaymethod/unslop
 - https://github.com/VoltAgent/awesome-design-md
@@ -92,7 +111,6 @@ Full workflow: `../workflows/ohneis-3d-website-guide.md`
 
 Star counts and "free tokens" claims are the creators' claims, not verified here.
 
-- https://github.com/DietrichGebert/ponytail
 - https://github.com/cheaper-inference/OmniRoute
 - https://github.com/addyosmani/agent-skills
 - https://github.com/Yeachan-Heo/oh-my-claudecode
