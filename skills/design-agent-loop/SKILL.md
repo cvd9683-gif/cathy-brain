@@ -5,7 +5,7 @@ description: Use when a designer wants to explore an interaction or concept idea
 
 # Design Agent Loop
 
-A workflow for designing with AI agents: turn an idea into something real early, react to it, and change it until it feels right. The goal is a tighter loop, not a one-shot design. The designer keeps the judgment between versions; the agent does the making.
+A workflow for designing with AI agents: turn an idea into something real early, react to it, and change it until it feels right. The goal is a tighter loop between making and judging. The designer keeps the judgment between versions; the agent does the making.
 
 Pick the mode that matches the request. A single idea can move through more than one mode.
 
