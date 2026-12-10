@@ -79,6 +79,12 @@ Not vendored, install the full plugin or tool instead:
 
 Cathy removed these because they fired too often or sent file text to an outside model provider. Do not reinstall them unless she asks: `using-superpowers`, `brainstorming` (both from obra/superpowers), and `caveman-compress` (from JuliusBrussee/caveman).
 
+### Written for this brain (not third-party)
+
+| Skill folder | Purpose | Source |
+|---|---|---|
+| `design-agent-loop` | Design with AI agents in a tight loop: explore an idea as several working prototypes, tune motion by feel in a localhost playground built on the real product asset, and populate repetitive design production from one template with exact values | John Bai, "Designing Grok Bot with Grok Bot": https://x.com/johnbai/article/2092019324797989023 |
+
 ## Related public repos (not vendored here)
 
 Install these from GitHub when the work needs them.
